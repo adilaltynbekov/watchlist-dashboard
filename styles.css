@@ -1,0 +1,52 @@
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  position: relative;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.35rem;
+  padding: 1rem;
+  border: 1px solid #333;
+  border-radius: 8px;
+  overflow: hidden;
+  color: #fff;
+  background-color: #18181b;
+  background-image:
+    linear-gradient(
+      to top,
+      rgba(9, 9, 11, 0.92),
+      rgba(9, 9, 11, 0.25) 60%,
+      rgba(9, 9, 11, 0.1)
+    ),
+    var(--card-bg);
+  background-size: cover;
+  background-position: center;
+}
+
+.card h2,
+.card p {
+  margin: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
